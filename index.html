@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+</head>
+<body>
+
+<script>
+  const vendedoras = [
+    "https://wa.me/5562999991111",
+    "https://wa.me/5562999992222",
+    "https://wa.me/5562999993333",
+    "https://wa.me/5562999994444"
+  ];
+
+  const sorteada = vendedoras[Math.floor(Math.random() * vendedoras.length)];
+
+  window.location.href = sorteada;
+</script>
+
+</body>
+</html>
